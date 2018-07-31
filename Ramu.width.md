@@ -1,4 +1,4 @@
-[Ramu.width](Ramu)  
+[Ramu](Ramu).width  
 readonly int
 
 ## Description
