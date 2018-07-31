@@ -8,7 +8,7 @@ While Ramu is running it will call the [GameObjs](GameObj) methods in this order
 - update
 - draw
 
-**Note ** that draw is the only one that is called even with [inLoop](inLoop) being false.
+**Note** that draw is the only one that is called even with [inLoop](inLoop) being false.
 
 ## Properties
 TODO: put ir alphabetial order  
