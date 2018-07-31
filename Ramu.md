@@ -1,6 +1,14 @@
 static class  
 ## Description
-Control de main loop, events and canvas.
+Control de main loop, events and canvas.  
+
+While Ramu is running it will call the [GameObjs](GameObj) methods in this order:
+- start
+- checkCollision
+- update
+- draw
+
+**Note ** that draw is the only one that is called even with [inLoop](inLoop) being false.
 
 ## Properties
 TODO: put ir alphabetial order  
