@@ -1,3 +1,4 @@
+[Ramu.width](Ramu)  
 readonly int
 
 ## Description
