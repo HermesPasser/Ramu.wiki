@@ -1,8 +1,8 @@
 ``Object`` [Ramu](Ramu).mousePosition
 
 ## Keys
-- ``int`` **X**: Mouse position in x.
-- ``int`` **Y**: Mouse position in y.  
+- ``int`` **X**: Mouse position in x. (the value before Ramu starts is 0) 
+- ``int`` **Y**: Mouse position in y. (the value before Ramu starts is 0)   
 
 ## Description
 Object with the mouse position on canvas.   
