@@ -24,5 +24,13 @@ While Ramu is running it will call the [GameObjs](GameObj)/[Drawables](Drawable)
 [VERSION](Ramu.VERSION)  
 [width](Ramu.width)  
 
+[pressedKeys](Ramu.pressedKeys)  
+
+[lastKeysPressed](Ramu.lastKeysPressed)  
+
+[clickedPosition](Ramu.clickedPosition)  
+
+[mousePosition](Ramu.mousePosition)  
+
 ## Static Methods
 [init](Ramu.init)
