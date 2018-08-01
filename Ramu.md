@@ -23,7 +23,7 @@ TODO: put ir alphabetial order
 [inLoop](Ramu.inLoop)   
 [canvas](Ramu.canvas)   
 [ctx](Ramu.ctx)   
-[time](Ramu.time.delta)   
+[time.delta](Ramu.time.delta)   
 
 ## Static Methods
 [init](Ramu.init)
