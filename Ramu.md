@@ -10,7 +10,7 @@ While Ramu is running it will call the [GameObjs](GameObj)/[Drawables](Drawable)
 
 **Note** that draw is the only one that is called even with [inLoop](inLoop) being false.
 
-## Properties
+## Static Variables
 [callDestroy ](Ramu.callDestroy)  
 [callSortCollision](Ramu.callSortCollision)  
 [callSortDraw](Ramu.callSortDraw)  
