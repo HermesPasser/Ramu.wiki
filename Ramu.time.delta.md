@@ -1,5 +1,4 @@
-[Ramu](Ramu).time.delta  
-float
+``float`` [Ramu](Ramu).time.delta  
 
 ## Description
-Time in milliseconds between one frame and another. 
+Time in milliseconds between current frame and the previous. 
