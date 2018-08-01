@@ -1,8 +1,8 @@
 [Ramu](Ramu).init(width, height)   
 
 ## Parameters
-- **width**: Width of the canvas. (optional, default is 500)  
-- **height**: Height of the canvas. (optional, default is 500)  
+- ``int`` **width**: Width of the canvas. (optional, default is 500)  
+- ``int`` **height**: Height of the canvas. (optional, default is 500)  
 
 ## Description
 Setup Ramu and call the game loop. 
