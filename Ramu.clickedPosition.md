@@ -5,7 +5,7 @@
 - ``int`` **Y**: Clicked/touched position in y.  
 
 ## Description
-Object with clicked/touched position on canvas. The object is emptied on the end of frame.   
+Object with the clicked/touched position on canvas. The object is emptied on the end of frame.   
 ```javascript
 let obj = new GameObj();
 if (!Ramu.Utils.isEmpty(Ramu.clickedPosition)){
