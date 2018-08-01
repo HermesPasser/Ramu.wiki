@@ -1,4 +1,4 @@
-static class  
+``static class`` Ramu  
 ## Description
 Control de game loop, events and canvas.  
 
