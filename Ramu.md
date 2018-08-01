@@ -19,11 +19,11 @@ TODO: put ir alphabetial order
 [callSortUpdate ](Ramu.callSortUpdate)  
 [callSortDraw](Ramu.callSortDraw)  
 [callSortCollision](Ramu.callSortCollision)  
-[debugMode](Ramu.debugMod)  
+[debugMode](Ramu.debugMode)  
 [inLoop](Ramu.inLoop)   
-[canvas](canvas.inLoop)   
-[ctx](canvas.ctx)   
-[time](canvas.time)   
+[canvas](Ramu.canvas)   
+[ctx](Ramu.ctx)   
+[time](Ramu.time)   
 
 ## Static Methods
 [init](Ramu.init)
