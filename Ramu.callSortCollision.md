@@ -1,0 +1,5 @@
+[Ramu](Ramu).callSortUpdate
+bool
+
+## Description
+Flag to tell Ramu to sort the checkCollision list in the loop. Is set to true every time that a [Collisor](Collisor) is created.
