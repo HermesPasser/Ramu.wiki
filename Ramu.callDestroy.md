@@ -1,5 +1,4 @@
-[Ramu](Ramu).callDestroy  
-bool
+``bool`` [Ramu](Ramu).callDestroy  
 
 ## Description
 Flag to tell Ramu to look for objects to remove from be called in the main loop.  
