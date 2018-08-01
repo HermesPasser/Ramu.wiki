@@ -1,8 +1,8 @@
 ``Object`` [Ramu](Ramu).clickedPosition
 
 ## Keys
-- ``int`` **X**: Mouse/touch position in x.
-- ``int`` **Y**: Mouse/touch position in y.  
+- ``int`` **X**: Clicked/touched position in x.
+- ``int`` **Y**: Clicked/touched position in y.  
 
 ## Description
 Object with clicked/touched position on canvas. The object is emptied on the end of frame.   
