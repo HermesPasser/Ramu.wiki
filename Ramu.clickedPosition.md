@@ -1,6 +1,6 @@
 ``Object`` [Ramu](Ramu).clickedPosition
 
-## Attributes
+## Keys
 - ``int`` **X**: Mouse/touch position in x.
 - ``int`` **Y**: Mouse/touch position in y.  
 
