@@ -16,21 +16,17 @@ While Ramu is running it will call the [GameObjs](GameObj)/[Drawables](Drawable)
 [callSortDraw](Ramu.callSortDraw)  
 [callSortUpdate ](Ramu.callSortUpdate)  
 [canvas](Ramu.canvas)   
+[clickedPosition](Ramu.clickedPosition)  
 [ctx](Ramu.ctx)   
 [debugMode](Ramu.debugMode)  
 [height](Ramu.height)  
 [inLoop](Ramu.inLoop)   
+[lastKeysPressed](Ramu.lastKeysPressed)  
+[mousePosition](Ramu.mousePosition)  
+[pressedKeys](Ramu.pressedKeys)  
 [time.delta](Ramu.time.delta)   
 [VERSION](Ramu.VERSION)  
 [width](Ramu.width)  
-
-[pressedKeys](Ramu.pressedKeys)  
-
-[lastKeysPressed](Ramu.lastKeysPressed)  
-
-[clickedPosition](Ramu.clickedPosition)  
-
-[mousePosition](Ramu.mousePosition)  
 
 ## Static Methods
 [init](Ramu.init)
