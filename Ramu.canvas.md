@@ -2,4 +2,4 @@
 HTML Canvas
 
 ## Description
-Canvas where the game is drawn. Is recreated when [init](init) is called.
+Canvas where the game is drawn.
