@@ -1,8 +1,8 @@
 ``static bool`` [Ramu.Math](Ramu.Math).overlap(rect1, rect2)   
 
 ## Parameters
-- [``Rect``](Rect) **rect1**: ... 
-- [``Rect``](Rect) **rect2**: ... 
+- [``Rect``](Rect) **rect1**: First rect to be checked the second. 
+- [``Rect``](Rect) **rect2**: Second rect to be checked the first. 
 
 ## Return
 ``bool``: Returns true if the rect's are overlapping and false if not. 
