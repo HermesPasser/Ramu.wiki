@@ -1,7 +1,7 @@
 ``static bool`` [Rect](Rect).hasNegativeValueInWH(rect)   
 
 ## Parameters
-- ``Rect`` **rect**: Rect that will be checked. 
+- [``Rect``](Rect) **rect**: Rect that will be checked. 
 
 ## Return
 A bool that represents if has a negative value or not in ``width`` or ``height``.  
