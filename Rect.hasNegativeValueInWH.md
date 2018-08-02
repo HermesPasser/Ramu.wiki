@@ -4,7 +4,7 @@
 - [``Rect``](Rect) **rect**: Rect that will be checked. 
 
 ## Return
-``bool``: True if it if has a negative value or not in ``width`` or ``height``.  
+``bool``: True if it has a negative value or not in ``width`` or ``height``.  
 
 ## Description
 Check if a rect has a negative value in ``width`` or ``height``. 
