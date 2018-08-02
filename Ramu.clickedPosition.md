@@ -1,4 +1,4 @@
-``Object`` [Ramu](Ramu).clickedPosition
+``static Object`` [Ramu](Ramu).clickedPosition
 
 ## Keys
 - ``int`` **X**: Clicked/touched position in x.
