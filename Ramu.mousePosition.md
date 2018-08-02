@@ -1,4 +1,4 @@
-``Object`` [Ramu](Ramu).mousePosition
+``static Object`` [Ramu](Ramu).mousePosition
 
 ## Keys
 - ``int`` **X**: Mouse position in x. (the value before Ramu starts is 0) 
