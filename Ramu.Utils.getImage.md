@@ -1,7 +1,7 @@
 ``static image`` [Ramu.Utils](Ramu.Utils).getImage(src)   
 
 ## Parameters
-- ``string`` **src**: Image source (link/filepath).  
+- ``string`` **src**: Image source (url/filepath).  
 
 ## Return
 ``image``: The image.  
