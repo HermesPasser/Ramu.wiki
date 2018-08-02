@@ -1,4 +1,4 @@
-``HTML Canvas``[Ramu](Ramu).VERSION  
+``static HTMLCanvas``[Ramu](Ramu).VERSION  
 
 ## Description
 Canvas where the game is drawn.  
