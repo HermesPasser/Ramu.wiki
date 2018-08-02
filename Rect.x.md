@@ -1,4 +1,4 @@
-``int`` [Rect](Rect).y
+``int`` [Rect](Rect).x
 
 ## Description
 Position in y.
