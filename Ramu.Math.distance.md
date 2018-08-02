@@ -8,7 +8,7 @@
 ``float``: The distance between the parameters.  
 
 ## Description
-Get the distance between two [GameObjs](GameObj)  
+Get the distance between two [GameObjs](GameObj).  
 ```javascript
 let player = GameObj(3, 6);
 let enemy = GameObj(6, 6);
