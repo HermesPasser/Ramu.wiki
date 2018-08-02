@@ -12,7 +12,7 @@ Get the distance between two [GameObjs](GameObj)
 ```javascript
 let player = GameObj(3, 6);
 let enemy = GameObj(6, 6);
-let distance = Editing Ramu.Math.distance(player, enemy);
+let distance = Ramu.Math.distance(player, enemy);
 
 if (distance < 2){
    console.log('died');
