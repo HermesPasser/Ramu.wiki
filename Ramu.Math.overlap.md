@@ -1,4 +1,4 @@
-``static float`` [Ramu.Math](Ramu.Math).overlap(rect1, rect2)   
+``static bool`` [Ramu.Math](Ramu.Math).overlap(rect1, rect2)   
 
 ## Parameters
 - [``Rect``](Rect) **rect1**: ... 
