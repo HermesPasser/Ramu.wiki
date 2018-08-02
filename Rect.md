@@ -13,13 +13,13 @@ let rect = new Rect(10, 10, 100, 100);
 ```
 
 ## Properties
-[height](Rect.height)  
-[width](Rect.width)  
-[x](Rect.x)  
-[y](Rect.y)  
+- [height](Rect.height)  
+- [width](Rect.width)  
+- [x](Rect.x)  
+- [y](Rect.y)  
 
 ### Static Methods
-[hasNegativeValue](Rect.hasNegativeValue)  
-[hasNegativeValueInWH](Rect.hasNegativeValueInWH)  
-[hasNegativeValueInXY](Rect.hasNegativeValueInXY)  
+- [hasNegativeValue](Rect.hasNegativeValue)  
+- [hasNegativeValueInWH](Rect.hasNegativeValueInWH)  
+- [hasNegativeValueInXY](Rect.hasNegativeValueInXY)  
 
