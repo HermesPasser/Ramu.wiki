@@ -1,4 +1,4 @@
-[Ramu](Ramu).init(width, height)   
+``static`` [Ramu](Ramu).init(width, height)   
 
 ## Parameters
 - ``int`` **width**: Width of the canvas. (optional, default is 500)  
