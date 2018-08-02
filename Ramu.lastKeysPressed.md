@@ -1,4 +1,4 @@
-``Object`` [Ramu](Ramu).lastKeysPressed
+``static Object`` [Ramu](Ramu).lastKeysPressed
 
 ## Description
 Object with all key presses in the current frame, the value is a empty object (``{}``) if no one key is pressed. The object is emptied on the end of frame.  
