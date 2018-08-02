@@ -1,4 +1,4 @@
-``Object`` [Rect](Rect).height
+``int`` [Rect](Rect).height
 
 ## Description
 [GameObj](GameObj) height.
