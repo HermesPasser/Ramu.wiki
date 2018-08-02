@@ -1,4 +1,4 @@
-``Obhect`` keyCode
+``Object`` keyCode
 ## Description
 Object with the key code of the main keyboard keys (uppercase  not included). 
 ```javascript
