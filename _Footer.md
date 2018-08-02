@@ -1,1 +1,1 @@
-[back to index](Home)
+[index](Home)
