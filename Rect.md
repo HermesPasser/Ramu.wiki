@@ -3,7 +3,6 @@
 Represents the position and size of an [GameObj](GameObj).  
 
 ## Constructor Parameters
-
 - ``int`` **x**: Position in x.  
 - ``int`` **y**: Position in y.  
 - ``int`` **w**: Width.   
@@ -22,4 +21,3 @@ let rect = new Rect(10, 10, 100, 100);
 - [hasNegativeValue](Rect.hasNegativeValue)  
 - [hasNegativeValueInWH](Rect.hasNegativeValueInWH)  
 - [hasNegativeValueInXY](Rect.hasNegativeValueInXY)  
-
