@@ -7,7 +7,7 @@
 ``bool``: Return true if the gameObj is outside of the canvas and false if not.  
 
 ## Description
-Check if the gameObject position (x,y) is out of the canvas.  
+Checks if the gameObject position (x,y) is out of the canvas.  
 ```javascript
 let gameobj = new GameObj(1, 2, 4, 4);
 
