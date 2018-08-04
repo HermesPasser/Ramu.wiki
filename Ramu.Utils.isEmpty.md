@@ -9,22 +9,19 @@
 ## Description
 Checks if the object is empty.
 
-In this example isEmpty will return true. You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();const%20o%20=%20{};if%20(Ramu.Utils.isEmpty(o)){%20%20new%20Text(%27is%20empty%27,%201,%2010,%20100);}%20else%20{%20%20new%20Text(%27is%20not%27,%201,%2010,%20100);}).
+In this example isEmpty will return true. You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0Aconst%20o%20=%20%7B%7D;%0Aif%20(Ramu.Utils.isEmpty(o))%7B%0A%20%20new%20Text(%27o%20is%20empty%27,%201,%2010,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o%20is%20not%27,%201,%2010,%20100);%0A%7D%0A%0Aconst%20o2%20=%20%7B%20item:%20%22value%22%20%7D;%0Aif%20(Ramu.Utils.isEmpty(o2))%7B%0A%20%20new%20Text(%27o2%20is%20empty%27,%201,%2050,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o2%20is%20not%27,%201,%2050,%20100);%0A%7D).
 ```javascript
 const o = {};
 if (Ramu.Utils.isEmpty(o)){
-  new Text('is empty', 1, 10, 100);
+  new Text('o is empty', 1, 10, 100);
 } else {
-  new Text('is not', 1, 10, 100);
+  new Text('o is not', 1, 10, 100);
 }
-``` 
 
-And in this example isEmpty will return false. You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();const%20o%20=%20{%20item:%20%22value%22%20};if%20(Ramu.Utils.isEmpty(o)){%20%20new%20Text(%27is%20empty%27,%201,%2010,%20100);}%20else%20{%20%20new%20Text(%27is%20not%27,%201,%2010,%20100);}).
-```javascript
-const o = { item: "value" };
-if (Ramu.Utils.isEmpty(o)){
-  new Text('is empty', 1, 10, 100);
+const o2 = { item: "value" };
+if (Ramu.Utils.isEmpty(o2)){
+  new Text('o2 is empty', 1, 50, 100);
 } else {
-  new Text('is not', 1, 10, 100);
+  new Text('o2 is not', 1, 50, 100);
 }
 ``` 
