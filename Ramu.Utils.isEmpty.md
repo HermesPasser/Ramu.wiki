@@ -9,7 +9,7 @@
 ## Description
 Checks if the object is empty.
 
-In this example isEmpty will return true. You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0Aconst%20o%20=%20%7B%7D;%0Aif%20(Ramu.Utils.isEmpty(o))%7B%0A%20%20new%20Text(%27o%20is%20empty%27,%201,%2010,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o%20is%20not%27,%201,%2010,%20100);%0A%7D%0A%0Aconst%20o2%20=%20%7B%20item:%20%22value%22%20%7D;%0Aif%20(Ramu.Utils.isEmpty(o2))%7B%0A%20%20new%20Text(%27o2%20is%20empty%27,%201,%2050,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o2%20is%20not%27,%201,%2050,%20100);%0A%7D).
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0Aconst%20o%20=%20%7B%7D;%0Aif%20(Ramu.Utils.isEmpty(o))%7B%0A%20%20new%20Text(%27o%20is%20empty%27,%201,%2010,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o%20is%20not%27,%201,%2010,%20100);%0A%7D%0A%0Aconst%20o2%20=%20%7B%20item:%20%22value%22%20%7D;%0Aif%20(Ramu.Utils.isEmpty(o2))%7B%0A%20%20new%20Text(%27o2%20is%20empty%27,%201,%2050,%20100);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27o2%20is%20not%27,%201,%2050,%20100);%0A%7D).
 ```javascript
 const o = {};
 if (Ramu.Utils.isEmpty(o)){
