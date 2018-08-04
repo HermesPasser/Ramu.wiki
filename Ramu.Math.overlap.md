@@ -8,7 +8,7 @@
 ``bool``: Returns true if the rect's are overlapping and false if not. 
 
 ## Description
-Check if the rect's are overlapping.
+Checks if the rect's are overlapping.
 ```javascript
 let r1 = new Rect(3, 5, 6, 7);
 let r2 = new Rect(3, 5, 6, 7);
