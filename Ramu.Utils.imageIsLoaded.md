@@ -9,7 +9,7 @@
 ## Description
 Checks if an image is loaded.  
 
-And in this example isEmpty will return false. You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0A%0Aconst%20ramuLogo%20=%20Ramu.Utils.getImage(%22https://i.imgur.com/E0Z8YMr.png%22);%0Aif%20(Ramu.Utils.imageIsLoaded(ramuLogo))%7B%0A%20%20%20let%20sprite%20=%20new%20Sprite(ramuLogo,%2020,%2020,%2059,%2070);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27the%20ramuLogo%20is%20taking%20too%20long%27,%2010,%20200,%20200);%0A%7D%0A%0Aconst%20imgEmpty%20=%20Ramu.Utils.getImage(%22%22);%0Aif%20(Ramu.Utils.imageIsLoaded(imgEmpty))%7B%0A%20%20%20let%20sprite2%20=%20new%20Sprite(imgEmpty,%2020,%2020,%2059,%2070);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27the%20imgEmpty%20is%20taking%20too%20long%27,%2010,%20200,%20200);%0A%7D).
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0A%0Aconst%20ramuLogo%20=%20Ramu.Utils.getImage(%22https://i.imgur.com/E0Z8YMr.png%22);%0Aif%20(Ramu.Utils.imageIsLoaded(ramuLogo))%7B%0A%20%20%20let%20sprite%20=%20new%20Sprite(ramuLogo,%2020,%2020,%2059,%2070);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27the%20ramuLogo%20is%20taking%20too%20long%27,%2010,%20200,%20200);%0A%7D%0A%0Aconst%20imgEmpty%20=%20Ramu.Utils.getImage(%22%22);%0Aif%20(Ramu.Utils.imageIsLoaded(imgEmpty))%7B%0A%20%20%20let%20sprite2%20=%20new%20Sprite(imgEmpty,%2020,%2020,%2059,%2070);%0A%7D%20else%20%7B%0A%20%20new%20Text(%27the%20imgEmpty%20is%20taking%20too%20long%27,%2010,%20200,%20200);%0A%7D).
 ```javascript
 const ramuLogo = Ramu.Utils.getImage("https://i.imgur.com/E0Z8YMr.png");
 if (Ramu.Utils.imageIsLoaded(ramuLogo)){
