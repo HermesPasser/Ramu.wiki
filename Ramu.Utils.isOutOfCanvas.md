@@ -17,3 +17,4 @@ if (Ramu.Utils.isOutOfCanvas(gameobj)){
   console.log('is not');
 }
 ``` 
+See also [Ramu.Utils.isInsideOfCanvas](Ramu.Utils.isInsideOfCanvas]
