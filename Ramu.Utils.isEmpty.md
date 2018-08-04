@@ -9,11 +9,10 @@
 ## Description
 Checks if the object is empty.
 ```javascript
-const ramuLogo = Ramu.Utils.getImage("https://i.imgur.com/E0Z8YMr.png");
-let sprite;
-if (Ramu.Utils.imageIsLoaded(ramuLogo)){
-   sprite = new Sprite(ramuLogo, 20, 20, 20, 20);
+const o = {};
+if (Ramu.Utils.isEmpty(o)){
+  alert('is empty');
 } else {
-  console.log('the image is takign too long');
+  alert('is not');
 }
 ``` 
