@@ -7,7 +7,7 @@
 ``bool``: Return true if the gameObj is inside of the canvas and false if not.  
 
 ## Description
-Check if the part of gameObject size (x,y,w,h) is inside of the canvas.  
+Checks if the part of gameObject size (x,y,w,h) is inside of the canvas.  
 ```javascript
 let gameobj = new GameObj(1, 2, 4, 4);
 
