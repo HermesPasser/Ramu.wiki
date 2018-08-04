@@ -7,7 +7,7 @@
 ``bool``: Return true if the image is loaded and false if not.  
 
 ## Description
-Check if an image is loaded.
+Checks if an image is loaded.
 ```javascript
 const ramuLogo = Ramu.Utils.getImage("https://i.imgur.com/E0Z8YMr.png");
 let sprite;
