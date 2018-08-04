@@ -6,7 +6,7 @@
 
 ## Description
 Object with the mouse position on canvas.   
-**Note** that it may return wrong values if the canvas is distorced (like with css).
+**Note:** it may return wrong values if the canvas is distorced (like with css).
 ```javascript
 let obj = new GameObj();
 obj.x = Ramu.mousePosition.X;
