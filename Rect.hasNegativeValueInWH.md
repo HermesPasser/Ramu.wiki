@@ -7,7 +7,7 @@
 ``bool``: True if it has a negative value or not in ``width`` or ``height``.  
 
 ## Description
-Check if a rect has a negative value in ``width`` or ``height``. 
+Checks if a rect has a negative value in ``width`` or ``height``. 
 ```javascript
 Ramu.init(25,25);
 let gameObj = new GameObj(30, 50, 3, 2);
