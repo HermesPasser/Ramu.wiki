@@ -17,7 +17,6 @@ let gameobj = new GameObject(10, 10, 100, 100);
 - [canUpdate](GameObj.canUpdate)  
 - [height](GameObj.height)  
 - [tag](GameObj.tag)  
-- [tag](GameObj.tag)  
 - [updatePriority](GameObj.updatePriority)  
 - [width](GameObj.width)  
 - [x](GameObj.x)  
