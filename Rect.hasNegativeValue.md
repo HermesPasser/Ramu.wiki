@@ -8,11 +8,23 @@
 
 ## Description
 Checks if a rect has a negative value. 
-```javascript
-Ramu.init(25,25);
-let gameObj = new GameObj(30, 50, 3, 2);
 
-if (Rect.hasNegativeValue(gameObj.toRect())
-   gameObj.destroy();
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?let%20gameObj%20=%20new%20GameObj(30,%2050,%203,%202);%0Alet%20txt%20=%20new%20Text(%27is%20off,%20y%20=%20%27%20+%20this.y,%2010,%2010,%20200);%0Alet%20has%20=%20false;%0A%0AgameObj.update%20=%20function()%7B%0A%20%20this.y%20-=%202;%0A%20%20%0A%20%20has%20=%20Rect.hasNegativeValue(gameObj.toRect());%0A%20%20txt.text%20=%20(has%20?%20%27is%20outside,%20y%20=%20%27%20:%20%27is%20inside,%20y%20=%20%27)%20+%20this.y;%0A%20%20if%20(has)%7B%0A%09%20%20gameObj.destroy();%0A%20%20%7D%0A%7D;%0A%0ARamu.init();).
+```javascript
+let gameObj = new GameObj(30, 50, 3, 2);
+let txt = new Text('is off, y = ' + this.y, 10, 10, 200);
+let has = false;
+
+gameObj.update = function(){
+  this.y -= 2;
+  
+  has = Rect.hasNegativeValue(gameObj.toRect());
+  txt.text = (has ? 'is outside, y = ' : 'is inside, y = ') + this.y;
+  if (has){
+	  gameObj.destroy();
+  }
+};
+
+Ramu.init(100, 100);
 ``` 
 See also [Rect.hasNegativeValueInWH](Rect.hasNegativeValueInWH) and [Rect.hasNegativeValueInXY](Rect.hasNegativeValueInXY).
