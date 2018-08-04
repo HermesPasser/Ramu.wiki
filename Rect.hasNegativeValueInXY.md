@@ -7,7 +7,7 @@
 ``bool``: True if it has a negative value or not ``x`` or ``y``.  
 
 ## Description
-Check if a rect has a negative value ``x`` or ``y``. 
+Checks if a rect has a negative value ``x`` or ``y``. 
 ```javascript
 Ramu.init(25,25);
 let gameObj = new GameObj(30, 50, 3, 2);
