@@ -9,10 +9,10 @@
 ## Description
 Checks if a rect has a negative value in ``width`` or ``height``. 
 
-You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?let%20gameObj%20=%20new%20GameObj(30,%2050,%20300,%2020);%0Alet%20txt%20=%20new%20Text(%27is%20off,%20y%20=%20%27%20+%20this.y,%2010,%2010,%20200);%0A%0AgameObj.update%20=%20function()%7B%0A%20%20this.width%20-=%202;%0A%20%20%0A%20%20const%20has%20=%20Rect.hasNegativeValueInWH(gameObj.toRect());%0A%20%20txt.text%20=%20(has%20?%20%27has%20negative%20value,%20width%20=%20%27%20:%20%27hasn%5C%27t%20negative%20value,%20width%20=%20%27)%20+%20this.width;%0A%20%20if%20(has)%7B%0A%09%20%20gameObj.destroy();%0A%20%20%7D%0A%7D;%0A%0ARamu.init();).
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?let%20gameObj%20=%20new%20GameObj(30,%2050,%20300,%2020);%0Alet%20txt%20=%20new%20Text(%27%27,%2010,%2010,%20200);%0A%0AgameObj.update%20=%20function()%7B%0A%20%20this.width%20-=%202;%0A%20%20%0A%20%20const%20has%20=%20Rect.hasNegativeValueInWH(gameObj.toRect());%0A%20%20txt.text%20=%20(has%20?%20%27has%20a%20negative%20value,%20width%20=%20%27%20:%20%27hasn%5C%27t%20a%20negative%20value,%20width%20=%20%27)%20+%20this.width;%0A%20%20if%20(has)%7B%0A%09%20%20gameObj.destroy();%0A%20%20%7D%0A%7D;%0A%0ARamu.init();).
 ```javascript
 let gameObj = new GameObj(30, 50, 300, 20);
-let txt = new Text('is off, y = ' + this.y, 10, 10, 200);
+let txt = new Text('', 10, 10, 200);
 
 gameObj.update = function(){
   this.width -= 2;
