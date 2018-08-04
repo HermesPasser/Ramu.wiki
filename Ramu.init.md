@@ -7,7 +7,7 @@
 ## Description
 Setup Ramu and call the game loop. 
 
-**Note** that it will throw an error if the code is called outside of a *body* tag.  
+**Note:** it will throw an error if the code is called outside of a *body* tag.  
 Called without parameters:  
 ```javascript
 Ramu.init();
