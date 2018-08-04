@@ -8,10 +8,12 @@
 Setup Ramu and call the game loop. 
 
 **Note:** it will throw an error if the code is called outside of a *body* tag.  
+
 Called without parameters: (You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();))  
 ```javascript
 Ramu.init();
 ``` 
+
 Called with parameters: (You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init(200,300);))  
 ```javascript
 Ramu.init(200, 300);
