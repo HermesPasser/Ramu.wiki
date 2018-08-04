@@ -9,11 +9,13 @@
 
 ## Description
 Checks if the rect's are overlapping.
+
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();%0A%0Alet%20r1%20=%20new%20Rect(3,%205,%206,%207);%0Alet%20r2%20=%20new%20Rect(3,%205,%206,%207);%0A%0Aif%20(Ramu.Math.overlap(r1,%20r2))%7B%0A%20%20%20let%20t%20=%20new%20Text(%27r1%20is%20overlapping%20the%20r2%27,%2010,%2010,%20150);%0A%7D).
 ```javascript
 let r1 = new Rect(3, 5, 6, 7);
 let r2 = new Rect(3, 5, 6, 7);
 
 if (Ramu.Math.overlap(r1, r2)){
-   console.log('r1 is overlapping the r2');
+   let t = new Text('r1 is overlapping the r2', 10, 10, 150);
 }
 ``` 
