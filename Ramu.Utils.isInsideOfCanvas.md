@@ -1,7 +1,7 @@
 ``static bool`` [Ramu.Utils](Ramu.Utils).isInsideOfCanvas(gameObject)   
 
 ## Parameters
-- [``gameObject``](GameObj) **gameObject**: gameObjectto be checked.  
+- [``gameObject``](GameObj) **gameObject**: gameObject to be checked.  
 
 ## Return
 ``bool``: Return true if the gameObj is inside of the canvas and false if not.  
