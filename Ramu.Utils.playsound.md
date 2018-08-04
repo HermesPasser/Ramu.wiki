@@ -11,6 +11,8 @@
 Play a sound.  
 
 **Note:** this method is deprecated, use [Ramu.Audio](Ramu.Audio) instead.
+
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?Ramu.init();let%20trainSnd%20=%20new%20Audio(%22https://hermespasser.github.io/p/ramu/losttrain/res/steam-train-whistle-daniel_simon.wav%22);Ramu.Utils.playSound(trainSnd);).
 ```javascript
 let trainSnd = new Audio("https://hermespasser.github.io/p/ramu/losttrain/res/steam-train-whistle-daniel_simon.wav");
 Ramu.Utils.playSound(trainSnd);
