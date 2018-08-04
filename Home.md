@@ -5,4 +5,5 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Ramu](Ramu)  
 [Ramu.Math](Ramu.Math)  
 [Ramu.Utils](Ramu.Utils)  
-[Rect](Rect)
+[Rect](Rect)  
+[GameObj](GameObj)
