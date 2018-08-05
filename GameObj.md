@@ -9,7 +9,7 @@ Baseclass for all objects.
 - ``int`` **w**: Width. (optional, default is 0)   
 - ``int`` **h**: Height. (optional, default is 0)   
 ```javascript
-let gameobj = new GameObject(10, 10, 100, 100);
+let gameobj = new GameObj(10, 10, 100, 100);
 ```
 
 ## Properties
