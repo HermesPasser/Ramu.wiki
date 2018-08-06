@@ -1,0 +1,16 @@
+``virtual`` [Drawable](Drawable).draw()   
+
+## Description
+Where the GameObj will be drawn. Will be called once per frame.  
+
+**Note:** if you try to draw something out of it then nothing will be drawn.  
+
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?class%20NewObj%20extends%20Drawable%7B%0A%20%20%20draw()%7B%0A%20%20%20%20%20%20//%20logic%20here%0A%20%20%7D%0A%7D).
+```javascript
+class NewObj extends Drawable{
+   draw(){
+      // logic here
+  }
+}
+``` 
+See also [GameObj.update](GameObj.update).
