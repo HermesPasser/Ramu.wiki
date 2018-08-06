@@ -1,4 +1,4 @@
 ``string`` [GameObj](GameObj).tag
 
 ## Description
-Used to identify an GameObj.
+Used to identify a GameObj.
