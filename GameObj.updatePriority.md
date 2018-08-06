@@ -1,4 +1,4 @@
 ``int`` [GameObj](GameObj).updatePriority
 
 ## Description
-Priority in the game loop's update list.  
+Priority in the game loop update list.  
