@@ -1,7 +1,7 @@
 ``class`` GameObj
 
 ## Description
-Baseclass for all objects.
+Base class for all objects.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x. (optional, default is 0)  
