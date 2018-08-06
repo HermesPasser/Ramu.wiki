@@ -1,7 +1,7 @@
 ``class`` Drawable
 
 ## Description
-Baseclass for all objects.
+Class responsible for drawing routines
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
