@@ -1,6 +1,6 @@
 ``int`` [GameObj](GameObj).width
 
 ## Description
-Position width.
+GameObj width.
 
 See also [GameObj.x](GameObj.x), [GameObj.y](GameObj.y) and [GameObj.height](GameObj.height).
