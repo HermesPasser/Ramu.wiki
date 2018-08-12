@@ -1,12 +1,13 @@
 Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 
-## Classes
+## Objects
 [keyCode](keyCode)  
+
+## Classes
 [Ramu](Ramu)  
 [Ramu.Math](Ramu.Math)  
 [Ramu.Utils](Ramu.Utils)  
 [Rect](Rect)  
-
 [GameObj](GameObj)  
 [Drawable](Drawable)  
 [Collisor](Collisor)  
