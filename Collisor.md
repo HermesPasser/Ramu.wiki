@@ -1,4 +1,4 @@
-``class`` Collisor extends [Drawable](Drawable)
+``class`` Collisor : [Drawable](Drawable)
 
 ## Description
 Class responsible for collision.
