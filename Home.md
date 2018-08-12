@@ -6,7 +6,9 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Ramu.Math](Ramu.Math)  
 [Ramu.Utils](Ramu.Utils)  
 [Rect](Rect)  
+
 [GameObj](GameObj)  
 [Drawable](Drawable)  
 [Collisor](Collisor)  
+
 [SimpleRectCollisor](SimpleRectCollisor)  
