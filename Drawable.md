@@ -1,4 +1,4 @@
-``class`` Drawable
+``class`` Drawable : [GameObj](GameObj)
 
 ## Description
 Class responsible for drawing routines
