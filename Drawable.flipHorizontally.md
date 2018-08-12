@@ -1,6 +1,6 @@
 ``bool`` [Drawable](Drawable).flipHorizontally
 
 ## Description
-Flip the gameObj horizontally.
+Flip the drawable horizontally.
 
 See also [Drawable.flipVertically](Drawable.flipVertically).
