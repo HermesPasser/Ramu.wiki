@@ -1,7 +1,7 @@
 ``virtual`` [Drawable](Drawable).draw()   
 
 ## Description
-Where the GameObj will be drawn. Will be called once per frame.  
+A GameObj that will be drawn in the canvas. It will be called once per frame.  
 
 **Note:** if you try to draw something out of it then nothing will be drawn after the [update](GameObj.update).  
 
