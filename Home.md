@@ -9,3 +9,4 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [GameObj](GameObj)  
 [Drawable](Drawable)  
 [Collisor](Collisor)  
+[SimpleRectCollisor](SimpleRectCollisor)  
