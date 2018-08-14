@@ -9,7 +9,7 @@ Class responsible for collision.
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
 ```javascript
-let coll = new Collisor(10, 10, 100, 100, true);
+let coll = new Collisor(10, 10, 100, 100);
 ```
 
 ## Properties
