@@ -4,7 +4,6 @@
 ....
 
 ## Properties
-- [currentTime ](Raycast.currentTime)  
 - [initX](Raycast.initX)  
 - [initY](Raycast.initY)  
 - [lifeTime](Raycast.lifeTime)  
