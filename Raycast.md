@@ -1,7 +1,7 @@
 ``class`` Raycast: [Collisor](Collisor)
 
 ## Description
-....
+A ray that intersects with a [Collisor](Collisor).
 
 ## Properties
 - [initX](Raycast.initX)  
