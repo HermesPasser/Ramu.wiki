@@ -20,4 +20,4 @@ Ramu.init();
 Ramu.debugMode = true;
 }
 ``` 
-See also [GameObj.update](GameObj.update) and [Drawable.draw](Drawable.draw).
+See also [Collisor.onCollision](Collisor.onCollision).
