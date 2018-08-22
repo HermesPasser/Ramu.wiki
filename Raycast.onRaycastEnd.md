@@ -18,6 +18,5 @@ new NewObj(1,3,5,6).init(0, 0, 20, 30, 10);
 
 Ramu.init();
 Ramu.debugMode = true;
-}
 ``` 
 See also [Collisor.onCollision](Collisor.onCollision).
