@@ -22,7 +22,7 @@ let sh = new Spritesheet(img, rec, 10, 10, 100, 100, true);
 - [sheet](Spritesheet.sheet)  
 
 ## Public Methods
-- [Spritesheet](Spritesheet.setPosition)  
+- [setPosition](Spritesheet.setPosition)  
 - [setSheet](Spritesheet.setSheet)  
 
 ## Inherited Members
