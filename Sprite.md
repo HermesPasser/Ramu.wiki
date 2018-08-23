@@ -10,10 +10,7 @@
 ```
 
 ## Properties
-...
-
-## Public Methods
-... 
+- [img](Sprite.img)  
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
