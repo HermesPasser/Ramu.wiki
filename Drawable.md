@@ -8,7 +8,7 @@ Class responsible for drawing routines
 - ``int`` **y**: Position in y.  
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
-- ``bool`` **canDraw**: Height. (optional, default is false)   
+- ``bool`` **canDraw**: Whether it will be drawn or not. (optional, default is false)   
 ```javascript
 let drw = new Drawable(10, 10, 100, 100, true);
 ```
