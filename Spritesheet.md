@@ -17,6 +17,11 @@
 
 ## Properties
 - [img](Spritesheet.img)  
+- [sheet](Spritesheet.sheet)  
+
+## Public Methods
+- [Spritesheet](Spritesheet.setPosition)  
+- [setSheet](Spritesheet.setSheet)  
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
