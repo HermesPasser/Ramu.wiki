@@ -14,3 +14,18 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 
 [SimpleRectCollisor](SimpleRectCollisor)  
 [Raycast](Raycast)  
+[Sprite](Sprite)  
+Spritesheet
+SpriteAnimation
+SpritesheetAnimation
+SpritesheetAnimator
+Clickable
+SimpleButtonBase
+SimpleSpriteButton
+SimpleSpritesheetButton
+Destroyer
+
+Audio
+Panorama
+Text
+SimpleParticle
