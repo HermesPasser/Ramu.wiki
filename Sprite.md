@@ -1,12 +1,18 @@
 ``class`` Sprite: [Drawable](Drawable)
 
 ## Description
-...
+Displays an image.
 
 ## Constructor Parameters
-... 
+- ``image`` **img**: The image.  
+- ``int`` **x**: Position in x.  
+- ``int`` **y**: Position in y.  
+- ``int`` **width**: Width.   
+- ``int`` **height**: Height.   
+- ``bool`` **canDraw**: Height. (optional, default is true)   
 ```javascript
-...
+let img = Ramu.Utils.getImage("image.png");
+let s = new Sprite(img, 10, 10, 100, 100, true);
 ```
 
 ## Properties
