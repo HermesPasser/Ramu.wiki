@@ -4,7 +4,7 @@
 Displays an image.
 
 ## Constructor Parameters
-- ``image`` **img**: The image.  
+- ``Image Object`` **img**: The image.  
 - ``int`` **x**: Position in x.  
 - ``int`` **y**: Position in y.  
 - ``int`` **width**: Width.   
