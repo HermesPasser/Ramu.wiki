@@ -1,4 +1,4 @@
-``class`` Sprite: [Drawable](Drawable)
+``class`` Sprite : [Drawable](Drawable)
 
 ## Description
 Displays an image.
@@ -9,7 +9,7 @@ Displays an image.
 - ``int`` **y**: Position in y.  
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
-- ``bool`` **canDraw**: Height. (optional, default is true)   
+- ``bool`` **canDraw**: Whether it will be drawn or not. (optional, default is true)   
 ```javascript
 let img = Ramu.Utils.getImage("image.png");
 let s = new Sprite(img, 10, 10, 100, 100, true);
