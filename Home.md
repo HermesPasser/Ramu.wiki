@@ -15,7 +15,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [SimpleRectCollisor](SimpleRectCollisor)  
 [Raycast](Raycast)  
 [Sprite](Sprite)  
-Spritesheet  
+[Spritesheet](Spritesheet)  
 SpriteAnimation  
 SpritesheetAnimation  
 SpritesheetAnimator  
