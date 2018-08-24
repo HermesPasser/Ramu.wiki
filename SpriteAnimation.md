@@ -1,4 +1,4 @@
-``class`` SpriteAnimation: [Drawable](Drawable)
+``class`` SpriteAnimation : [Drawable](Drawable)
 
 ## Description
 ....
