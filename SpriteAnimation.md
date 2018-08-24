@@ -17,6 +17,8 @@ let sa = new SpriteAnimation(10,10,10,10);
 ## Properties
 
 ## Public Methods 
+[addFrame](SpriteAnimation.addFrame)
+[reset](SpriteAnimation.reset)
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
