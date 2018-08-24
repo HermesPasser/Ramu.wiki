@@ -10,8 +10,9 @@ Displays an image.
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
 - ``bool`` **canDraw**: Whether it will be drawn or not. (optional, default is true)   
+You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?let%20img%20=%20Ramu.Utils.getImage(%22https://i.imgur.com/E0Z8YMr.png%22);%0Alet%20s%20=%20new%20Sprite(img,%2010,%2010,%20100,%20100,%20true);%0A%0ARamu.init();).
 ```javascript
-let img = Ramu.Utils.getImage("image.png");
+let img = Ramu.Utils.getImage("https://i.imgur.com/E0Z8YMr.png");
 let s = new Sprite(img, 10, 10, 100, 100, true);
 ```
 
