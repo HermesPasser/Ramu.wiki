@@ -16,7 +16,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Raycast](Raycast)  
 [Sprite](Sprite)  
 [Spritesheet](Spritesheet)  
-SpriteAnimation  
+[SpriteAnimation](SpriteAnimation)  
 SpritesheetAnimation  
 SpritesheetAnimator  
 Clickable  
