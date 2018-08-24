@@ -10,7 +10,6 @@
 - ``int`` **height**: Height.   
 ```javascript
 let img = Ramu.Utils.getImage("image.png");
-let rec = new Rect(20, 20, 40, 40);
 let sa = new SpriteAnimation(10,10,10,10);
 ```
 
