@@ -4,7 +4,6 @@
 ....
 
 ## Constructor Parameters
-- ``...`` **...**: ....   
 - ``int`` **x**: Position in x.  
 - ``int`` **y**: Position in y.  
 - ``int`` **width**: Width.   
@@ -12,7 +11,7 @@
 ```javascript
 let img = Ramu.Utils.getImage("image.png");
 let rec = new Rect(20, 20, 40, 40);
-let sa = new SpriteAnimation(...);
+let sa = new SpriteAnimation(10,10,10,10);
 ```
 
 ## Properties
