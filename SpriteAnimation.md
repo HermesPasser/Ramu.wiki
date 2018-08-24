@@ -11,6 +11,7 @@
 ```javascript
 let img = Ramu.Utils.getImage("image.png");
 let sa = new SpriteAnimation(10,10,10,10);
+sa.addFrame(img);
 ```
 
 ## Properties
