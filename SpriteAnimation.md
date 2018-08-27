@@ -15,6 +15,10 @@ sa.addFrame(img);
 ```
 
 ## Properties
+[animationIsOver](SpriteAnimation.animationIsOver)  
+[animationPause](SpriteAnimation.animationPause)  
+[animationTime](SpriteAnimation.animationTime)  
+[playInLoop](SpriteAnimation.playInLoop)  
 
 ## Public Methods 
 [addFrame](SpriteAnimation.addFrame)  
