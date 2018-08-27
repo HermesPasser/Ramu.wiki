@@ -15,14 +15,14 @@ sa.addFrame(img);
 ```
 
 ## Properties
-[animationIsOver](SpriteAnimation.animationIsOver)  
-[animationPause](SpriteAnimation.animationPause)  
-[animationTime](SpriteAnimation.animationTime)  
-[playInLoop](SpriteAnimation.playInLoop)  
+- [animationIsOver](SpriteAnimation.animationIsOver)  
+- [animationPause](SpriteAnimation.animationPause)  
+- [animationTime](SpriteAnimation.animationTime)  
+- [playInLoop](SpriteAnimation.playInLoop)  
 
 ## Public Methods 
-[addFrame](SpriteAnimation.addFrame)  
-[reset](SpriteAnimation.reset)  
+- [addFrame](SpriteAnimation.addFrame)  
+- [reset](SpriteAnimation.reset)  
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
