@@ -1,7 +1,7 @@
 [GameObj](GameObj).setActive(bool)   
 
 ## Parameters
-``bool``: Set whether it will be active or not.  
+``bool`` **bool**: Set whether it will be active or not.  
 
 ## Description
 Enable/Disable the GameObj, if is false then the GameObj will not be called by the game loop.  
