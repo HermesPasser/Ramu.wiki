@@ -1,7 +1,7 @@
 ``class`` SpriteAnimation : [Drawable](Drawable)
 
 ## Description
-....
+Displays an animation of sprites.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
