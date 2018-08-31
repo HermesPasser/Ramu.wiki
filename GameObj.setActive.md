@@ -1,6 +1,6 @@
 [GameObj](GameObj).setActive(bool)   
 
-## Return
+## Parameters
 ``bool``: Set whether it will be active or not.  
 
 ## Description
