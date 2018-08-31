@@ -1,4 +1,4 @@
-``float`` [SpriteAnimation](SpriteAnimation).n
+``float`` [SpriteAnimation](SpriteAnimation).animationTime  
 
 ## Description
 Time to change of frame (sprite).
