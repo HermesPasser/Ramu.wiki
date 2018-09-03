@@ -4,6 +4,8 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [keyCode](keyCode)  
 
 ## Classes
+
+### Core
 [Ramu](Ramu)  
 [Ramu.Math](Ramu.Math)  
 [Ramu.Utils](Ramu.Utils)  
@@ -12,6 +14,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Drawable](Drawable)  
 [Collisor](Collisor)  
 
+### Essentials
 [SimpleRectCollisor](SimpleRectCollisor)  
 [Raycast](Raycast)  
 [Sprite](Sprite)  
@@ -25,6 +28,7 @@ SimpleSpriteButton
 SimpleSpritesheetButton  
 Destroyer  
 
+### Utils
 Audio  
 Panorama  
 Text  
