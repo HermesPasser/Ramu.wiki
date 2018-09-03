@@ -29,7 +29,7 @@ sa.addFrame(new Rect(0,0,5,5));
 - [canDraw](Drawable.canDraw)  
 - [canUpdate](GameObj.canUpdate)  
 - [destroy](GameObj.destroy)  
-- [draw](Drawable.draw) *(overrited)*  
+- [draw](Drawable.draw)   
 - [drawOutOfCanvas](Drawable.drawOutOfCanvas)  
 - [drawPriority](Drawable.drawPriority)  
 - [flipHorizontally](Drawable.flipHorizontally)  
@@ -41,7 +41,7 @@ sa.addFrame(new Rect(0,0,5,5));
 - [start](GameObj.start)  
 - [tag](GameObj.tag)  
 - [toRect](GameObj.toRect)  
-- [update](GameObj.update) *(overrited)*   
+- [update](GameObj.update)   
 - [updatePriority](GameObj.updatePriority)  
 - [width](GameObj.width)  
 - [x](GameObj.x)  
