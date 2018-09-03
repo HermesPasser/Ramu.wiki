@@ -18,7 +18,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Spritesheet](Spritesheet)  
 [SpriteAnimation](SpriteAnimation)  
 [SpritesheetAnimation](SpritesheetAnimation)  
-SpritesheetAnimator  
+[SpritesheetAnimator](SpritesheetAnimator)  
 Clickable  
 SimpleButtonBase  
 SimpleSpriteButton  
