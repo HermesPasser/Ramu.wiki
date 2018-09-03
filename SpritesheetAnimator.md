@@ -1,0 +1,15 @@
+
+- [anim](SpritesheetAnimator.anim)   
+- [animDrawPriority](SpritesheetAnimator.animDrawPriority)   
+
+- [setCanDraw](SpritesheetAnimator.setCanDraw)   
+- [setDrawPriority](SpritesheetAnimator.setDrawPriority)   
+- [addAnimation](SpritesheetAnimator.addAnimation)   
+- [setCurrentAnimation](SpritesheetAnimator.setCurrentAnimation)   
+- [getCurrentAnimationID](SpritesheetAnimator.getCurrentAnimationID)   
+- [setFlipHorizontally](SpritesheetAnimator.setFlipHorizontally)   
+- [setFlipVertically](SpritesheetAnimator.setFlipVertically)   
+- [setX](SpritesheetAnimator.setX)   
+- [setY](SpritesheetAnimator.setY)   
+- [addX](SpritesheetAnimator.addX)   
+- [addY](SpritesheetAnimator.addY)   
