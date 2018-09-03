@@ -1,7 +1,7 @@
 ``class`` Drawable : [GameObj](GameObj)
 
 ## Description
-Class responsible for drawing routines
+Class responsible for drawing routines.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
