@@ -1,15 +1,45 @@
+``class`` SpritesheetAnimator : [GameObj](GameObj)
 
+## Description
+...
+
+## Constructor Parameters
+- ``int`` **x**: Position in x.  
+- ``int`` **y**: Position in y.  
+- ``int`` **width**: Width.   
+- ``int`` **height**: Height.     
+```javascript
+...
+```
+
+## Properties
 - [anim](SpritesheetAnimator.anim)   
 - [animDrawPriority](SpritesheetAnimator.animDrawPriority)   
 
-- [setCanDraw](SpritesheetAnimator.setCanDraw)   
-- [setDrawPriority](SpritesheetAnimator.setDrawPriority)   
+## Public Methods
 - [addAnimation](SpritesheetAnimator.addAnimation)   
-- [setCurrentAnimation](SpritesheetAnimator.setCurrentAnimation)   
+- [addX](SpritesheetAnimator.addX)   
+- [addY](SpritesheetAnimator.addY)  
+- [setCanDraw](SpritesheetAnimator.setCanDraw)   
 - [getCurrentAnimationID](SpritesheetAnimator.getCurrentAnimationID)   
+- [setCurrentAnimation](SpritesheetAnimator.setCurrentAnimation)   
+- [setDrawPriority](SpritesheetAnimator.setDrawPriority)   
 - [setFlipHorizontally](SpritesheetAnimator.setFlipHorizontally)   
 - [setFlipVertically](SpritesheetAnimator.setFlipVertically)   
 - [setX](SpritesheetAnimator.setX)   
 - [setY](SpritesheetAnimator.setY)   
-- [addX](SpritesheetAnimator.addX)   
-- [addY](SpritesheetAnimator.addY)   
+
+## Inherited Members
+- [canDestroy](GameObj.canDestroy)  
+- [canUpdate](GameObj.canUpdate)  
+- [destroy](GameObj.destroy)  
+- [height](GameObj.height)  
+- [setActive](GameObj.setActive)  
+- [start](GameObj.start)  
+- [tag](GameObj.tag)  
+- [toRect](GameObj.toRect)  
+- [update](GameObj.update)   
+- [updatePriority](GameObj.updatePriority)  
+- [width](GameObj.width)  
+- [x](GameObj.x)  
+- [y](GameObj.y)     
