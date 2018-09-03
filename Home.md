@@ -15,17 +15,25 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Collisor](Collisor)  
 
 ### Essentials
+
+#### Collision
 [SimpleRectCollisor](SimpleRectCollisor)  
 [Raycast](Raycast)  
+
+#### Imaging
 [Sprite](Sprite)  
 [Spritesheet](Spritesheet)  
 [SpriteAnimation](SpriteAnimation)  
 [SpritesheetAnimation](SpritesheetAnimation)  
 [SpritesheetAnimator](SpritesheetAnimator)  
+
+#### Mouse
 Clickable  
 SimpleButtonBase  
 SimpleSpriteButton  
 SimpleSpritesheetButton  
+
+#### Other
 Destroyer  
 
 ### Utils
