@@ -3,6 +3,8 @@
 ## Description
 ...
 
+**Note:** in the next version this class will be renamed to *Animator*.
+
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
 - ``int`` **y**: Position in y.  
