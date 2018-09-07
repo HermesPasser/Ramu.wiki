@@ -11,7 +11,10 @@
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.     
 ```javascript
-...
+let sh = new SpritesheetAnimation(Ramu.Utils.getImage("image.png"),10,10,10,10);
+sh.addFrame(new Rect(0,0,5,5));
+let animator = new SpritesheetAnimator(10, 10, 10, 10);
+animator.addAnimation("id", sh); 
 ```
 
 ## Properties
