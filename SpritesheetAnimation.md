@@ -1,4 +1,4 @@
-``class`` SpriteAnimation : [SpriteAnimation](SpriteAnimation)
+``class`` SpritesheetAnimation : [SpriteAnimation](SpriteAnimation)
 
 ## Description
 Displays an animation using sheets of an image.
@@ -11,7 +11,7 @@ Displays an animation using sheets of an image.
 - ``int`` **height**: Height.   
 ```javascript
 let img = Ramu.Utils.getImage("image.png");
-let sa = new SpriteAnimation(img,10,10,10,10);
+let sa = new SpritesheetAnimation(img,10,10,10,10);
 sa.addFrame(new Rect(0,0,5,5));
 ```
 
