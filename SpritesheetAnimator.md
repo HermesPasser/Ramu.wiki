@@ -3,7 +3,7 @@
 ## Description
 ...
 
-**Note:** in the next version this class will be renamed to *Animator*.
+**Note:** in the next version this class will be renamed to *Animator* and will supports [SpriteAnimation](SpriteAnimation).
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
