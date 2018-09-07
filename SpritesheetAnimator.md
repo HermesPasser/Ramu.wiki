@@ -1,7 +1,7 @@
 ``class`` SpritesheetAnimator : [GameObj](GameObj)
 
 ## Description
-...
+Unify and controls [Spritesheet](Spritesheet).  
 
 **Note:** in the next version this will be renamed to *Animator* and will supports [SpriteAnimation](SpriteAnimation).
 
