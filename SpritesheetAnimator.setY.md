@@ -1,7 +1,7 @@
-[SpritesheetAnimator](SpritesheetAnimator).setX()   
+[SpritesheetAnimator](SpritesheetAnimator).setY()   
 
 ## Parameters
-``int`` **x**: Value of [x](GameObj.x).  
+``int`` **y**: Value of [y](GameObj.y).  
 
 ## Description
 Set the y position of it and its animations.
