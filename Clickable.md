@@ -5,8 +5,11 @@
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.   
+- ``int`` **x**: Position in y.   
+- ``int`` **width**: Width.   
+- ``int`` **height**: Height.   
 ```javascript
-let ... = new ...(10, 10, 100, 100, true);
+let clk = new Clickable(10, 10, 100, 100);
 ```
 
 ## Properties
