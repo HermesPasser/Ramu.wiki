@@ -1,7 +1,7 @@
 [SpritesheetAnimator](SpritesheetAnimator).setFlipVertically()   
 
 ## Parameters
-``bool`` **bool**: Value of [canDraw](Drawable.flipVertically).  
+``bool`` **bool**: Value of [flipVertically](Drawable.flipVertically).  
 
 ## Description
 Set the flipVertically of the animations.
