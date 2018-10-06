@@ -13,11 +13,13 @@ let clk = new Clickable(10, 10, 100, 100);
 ```
 
 ## Properties
-- [...](Clickable.)  
-
+- [enabled ](Clickable.enabled)  
 
 ## Public Methods
 - [...](Clickable.)  
+
+## Static Methods
+- [...](Clickable.) 
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
