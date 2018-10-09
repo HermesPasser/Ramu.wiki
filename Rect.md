@@ -1,6 +1,6 @@
 ``class`` Rect  
 ## Description
-Represents the position and size of an [GameObj](GameObj).  
+Represents the position and size of a [GameObj](GameObj).  
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.  
