@@ -13,7 +13,12 @@ let clk = new Clickable(10, 10, 100, 100);
 ```
 
 ## Properties
-- [](SimpleButtonBase.)  
+- [drawableBeforeClick](SimpleButtonBase.drawableBeforeClick)  
+- [drawableClick](SimpleButtonBase.drawableClick)  
+- [drawableHover](SimpleButtonBase.drawableHover)  
+- [drawableImage](SimpleButtonBase.drawableImage)  
+- [drawableNormal](SimpleButtonBase.drawableNormal)  
+- [drawableObj](SimpleButtonBase.drawableObj)  
 
 ## Public Methods
 - [](SimpleButtonBase.)  
