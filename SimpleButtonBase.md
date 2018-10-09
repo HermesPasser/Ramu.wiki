@@ -1,4 +1,4 @@
-``class`` Clickable : [GameObj](GameObj)
+``class`` SimpleButtonBase : [Clickable](Clickable 
 
 ## Description
 Base class for cliclable objects.
