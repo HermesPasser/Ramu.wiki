@@ -1,7 +1,7 @@
 ``class`` Clickable : [GameObj](GameObj)
 
 ## Description
-.
+Base class for cliclable objects.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.   
@@ -13,13 +13,16 @@ let clk = new Clickable(10, 10, 100, 100);
 ```
 
 ## Properties
-- [enabled ](Clickable.enabled)  
+- [enabled](Clickable.enabled)  
 
 ## Public Methods
-- [...](Clickable.)  
+- [onClick](Clickable.onClick)  
+- [onHoverEnter](Clickable.onHoverEnter)  
+- [onHoverExit](Clickable.onHoverExit)  
+- [onHoverStay](Clickable.onHoverStay)  
 
 ## Static Methods
-- [...](Clickable.) 
+- [clickEventExists](Clickable.clickEventExists) 
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
