@@ -1,4 +1,4 @@
-``class`` SimpleButtonBase : [Clickable](Clickable) 
+``abstract class`` SimpleButtonBase : [Clickable](Clickable) 
 
 ## Description
 Base class for SimpleButton classes.
@@ -8,9 +8,6 @@ Base class for SimpleButton classes.
 - ``int`` **x**: Position in y.   
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
-```javascript
-let clk = new SimpleButtonBase(10, 10, 100, 100);
-```
 
 ## Properties 
 - [drawableClick](SimpleButtonBase.drawableClick)  
