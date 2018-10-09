@@ -9,7 +9,7 @@ Base class for SimpleButton classes.
 - ``int`` **width**: Width.   
 - ``int`` **height**: Height.   
 ```javascript
-let clk = new Clickable(10, 10, 100, 100);
+let clk = new SimpleButtonBase(10, 10, 100, 100);
 ```
 
 ## Properties
@@ -21,7 +21,12 @@ let clk = new Clickable(10, 10, 100, 100);
 - [drawableObj](SimpleButtonBase.drawableObj)  
 
 ## Public Methods
-- [](SimpleButtonBase.)  
+- [setEnabled](SimpleButtonBase.setEnabled)  
+- [setOnClick](SimpleButtonBase.setOnClick)  
+- [setOnHoverEnter](SimpleButtonBase.setOnHoverEnter)  
+- [setOnHoverExit](SimpleButtonBase.setOnHoverExit)  
+- [setOnHoverStay](SimpleButtonBase.setOnHoverStay)  
+- [setRect](SimpleButtonBase.setRect)  
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
