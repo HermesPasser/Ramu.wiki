@@ -1,8 +1,7 @@
 ``readonly object`` [drawableImage](SimpleButtonBase).drawableImage
 
 ## Description
-Object used by [drawableObj](SimpleButtonBase.drawableObj) to draw on when the SimpleButton is clicked
-Current object being drawn.  
+Current object being drawn by [drawableObj](SimpleButtonBase.drawableObj).  
 
 **Note:** It will be a [sprite](Sprite) on [SimpleSpriteButton](SimpleSpriteButton) and a [spritesheet](Spritesheet) on [SimpleSpritesheetButton](SimpleSpritesheetButton).
 
