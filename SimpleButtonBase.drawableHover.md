@@ -1,4 +1,4 @@
-``readonly [Drawable](Drawable)`` [SimpleButtonBase](SimpleButtonBase).drawableHover
+``readonly ``[``Drawable``](Drawable) [SimpleButtonBase](SimpleButtonBase).drawableHover
 
 ## Description
 .
