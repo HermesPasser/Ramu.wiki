@@ -1,4 +1,4 @@
-``readonly [Drawable](Drawable)`` [SimpleButtonBase](SimpleButtonBase).drawableNormal
+``readonly ``[``Drawable``](Drawable) [SimpleButtonBase](SimpleButtonBase).drawableNormal
 
 ## Description
 .
