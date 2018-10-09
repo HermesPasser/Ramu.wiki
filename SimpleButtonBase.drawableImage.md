@@ -1,6 +1,6 @@
-``readonly ``[``Drawable``](Drawable) [SimpleButtonBase](SimpleButtonBase).drawableNormal
+``readonly ``[``Drawable``](Drawable) [drawableImage](SimpleButtonBase).drawableImage
 
 ## Description
-Object to be drawn when the SimpleButton is on hover.  
+Current object being drawn.  
 
-See also [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick), [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick) [SimpleButtonBase.drawableImage](SimpleButtonBase.drawableImage), [SimpleButtonBase.drawableNormal](SimpleButtonBase.drawableNormal), and [SimpleButtonBase.drawableObj](SimpleButtonBase.drawableObj).
+See also [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick), [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick) [SimpleButtonBase.drawableHover](SimpleButtonBase.drawableHover), [SimpleButtonBase.drawableNormal](SimpleButtonBase.drawableNormal), and [SimpleButtonBase.drawableObj](SimpleButtonBase.drawableObj).
