@@ -12,8 +12,7 @@ Base class for SimpleButton classes.
 let clk = new SimpleButtonBase(10, 10, 100, 100);
 ```
 
-## Properties
-- [drawableBeforeClick](SimpleButtonBase.drawableBeforeClick)  
+## Properties 
 - [drawableClick](SimpleButtonBase.drawableClick)  
 - [drawableHover](SimpleButtonBase.drawableHover)  
 - [drawableImage](SimpleButtonBase.drawableImage)  
