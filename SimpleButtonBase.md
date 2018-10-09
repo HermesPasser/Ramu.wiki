@@ -1,7 +1,7 @@
-``class`` SimpleButtonBase : [Clickable](Clickable 
+``class`` SimpleButtonBase : [Clickable](Clickable) 
 
 ## Description
-Base class for cliclable objects.
+Base class for SimpleButton classes.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.   
