@@ -10,4 +10,3 @@ You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/t
 ```javascript
 new Text("Event exists? " + Clickable.clickEventExists(), 10, 10, 200);
 ``` 
-See also [Clickable.onHoverEnter](Clickable.onHoverEnter) and [Clickable.onHoverExit](Clickable.onHoverExit).
