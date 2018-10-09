@@ -3,4 +3,4 @@
 ## Description
 Object to be drawn when the SimpleButton is on hover.  
 
-See also [drawableClick](SimpleButtonBase.drawableClick), [drawableClick](SimpleButtonBase.drawableClick) [drawableImage](SimpleButtonBase.drawableImage), [drawableNormal](SimpleButtonBase.drawableNormal), and [drawableObj](SimpleButtonBase.drawableObj).
+See also [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick), [SimpleButtonBase.drawableClick](SimpleButtonBase.drawableClick) [SimpleButtonBase.drawableImage](SimpleButtonBase.drawableImage), [SimpleButtonBase.drawableNormal](SimpleButtonBase.drawableNormal), and [SimpleButtonBase.drawableObj](SimpleButtonBase.drawableObj).
