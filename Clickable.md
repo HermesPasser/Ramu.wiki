@@ -1,7 +1,7 @@
 ``class`` Clickable : [GameObj](GameObj)
 
 ## Description
-Base class for cliclable objects.
+Base class for clickable classes.
 
 ## Constructor Parameters
 - ``int`` **x**: Position in x.   
