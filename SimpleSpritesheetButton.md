@@ -13,7 +13,7 @@ A simple spritesheet button.
 - [``Rect``](Rect) **rectHover**: Rect on hover. (optional, default is null)    
 - [``Rect``](Rect) **rectClick**: Rect on click. (optional, default is null)   
 ```javascript
-new SimpleSpriteButton(30, 30, 50, 50, img, rectNormal, rectHover, rectClick);
+new SimpleSpritesheetButton(30, 30, 50, 50, img, rectNormal, rectHover, rectClick);
 ```
 
 ## Inherited Members
