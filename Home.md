@@ -31,7 +31,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [Clickable](Clickable)  
 [SimpleButtonBase](SimpleButtonBase)  
 [SimpleSpriteButton](SimpleSpriteButton)  
-SimpleSpritesheetButton  
+[SimpleSpritesheetButton](SimpleSpritesheetButton)  
 
 #### Other
 Destroyer  
