@@ -34,7 +34,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [SimpleSpritesheetButton](SimpleSpritesheetButton)  
 
 #### Other
-Destroyer  
+[Destroyer](Destroyer)  
 
 ### Utils
 Audio  
