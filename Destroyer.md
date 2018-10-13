@@ -1,7 +1,7 @@
 ``class`` Destroyer : [GameObj](GameObj)
 
 ## Description
-Class responsible for drawing routines.
+Destroy a GameObj after a period of time.
 
 ## Constructor Parameters
 - ``float`` **time**: Time to destroy the gameObj.  
