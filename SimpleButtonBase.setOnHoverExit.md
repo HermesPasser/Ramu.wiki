@@ -13,4 +13,4 @@ btn.setOnHoverExit(function(){
    /*...*/
 });
 ``` 
-See also [SimpleButtonBase.setOnClick](SimpleButtonBase.setOnClick), [SimpleButtonBase.setOnHoverExit](SimpleButtonBase.setOnHoverExit) and [SimpleButtonBase.setOnHoverStay](SimpleButtonBase.setOnHoverStay).
+See also [SimpleButtonBase.setOnClick](SimpleButtonBase.setOnClick), [SimpleButtonBase.setOnHoverEnter](SimpleButtonBase.setOnHoverEnter) and [SimpleButtonBase.setOnHoverStay](SimpleButtonBase.setOnHoverStay).
