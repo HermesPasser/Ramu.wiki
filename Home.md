@@ -33,11 +33,9 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 [SimpleSpriteButton](SimpleSpriteButton)  
 [SimpleSpritesheetButton](SimpleSpritesheetButton)  
 
-#### Other
-[Destroyer](Destroyer)  
-
 ### Utils
-Audio  
-Panorama  
+[Destroyer](Destroyer)  
+[Audio](Audio)  
 Text  
+Panorama  
 SimpleParticle  
