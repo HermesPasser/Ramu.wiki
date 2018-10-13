@@ -1,4 +1,4 @@
-``virtual`` [SimpleButtonBase](SimpleButtonBase).setEnabled()   
+[SimpleButtonBase](SimpleButtonBase).setEnabled()   
 
 ## Parameters
 ``bool`` **bool**: Set whether it will be enabled or not.  
