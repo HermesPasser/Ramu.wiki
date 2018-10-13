@@ -30,7 +30,7 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 #### Mouse
 [Clickable](Clickable)  
 [SimpleButtonBase](SimpleButtonBase)  
-SimpleSpriteButton  
+[SimpleSpriteButton](SimpleSpriteButton)  
 SimpleSpritesheetButton  
 
 #### Other
