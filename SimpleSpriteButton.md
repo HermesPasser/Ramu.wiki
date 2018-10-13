@@ -9,8 +9,8 @@ A simple sprite button.
 - ``int`` **w**: Width.   
 - ``int`` **h**: Height.   
 - [``Sprite``](Sprite) **bottonImg**: Default image.    
-- [``Sprite``](Sprite) **buttonHover **: Image on hover. (optional, default is null)    
-- [``Sprite``](Sprite) **buttonClick **: Image on click. (optional, default is null)   
+- [``Sprite``](Sprite) **buttonHover**: Image on hover. (optional, default is null)    
+- [``Sprite``](Sprite) **buttonClick**: Image on click. (optional, default is null)   
 ```javascript
 new SimpleSpriteButton(30, 30, 50, 50, imgNormal, imgHover, imgClick);
 ```
