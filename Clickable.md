@@ -6,8 +6,8 @@ Base class for clickable classes.
 ## Constructor Parameters
 - ``int`` **x**: Position in x.   
 - ``int`` **x**: Position in y.   
-- ``int`` **width**: Width.   
-- ``int`` **height**: Height.   
+- ``int`` **w**: Width.   
+- ``int`` **h**: Height.   
 ```javascript
 let clk = new Clickable(10, 10, 100, 100);
 ```
