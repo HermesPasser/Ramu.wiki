@@ -9,9 +9,9 @@ A simple spritesheet button.
 - ``int`` **w**: Width.   
 - ``int`` **h**: Height.   
 - ``Image Object`` **img**: The image.   
-- [``Sprite``](Sprite) **rectNormal**: Default rect.    
-- [``Sprite``](Sprite) **rectHover **: Rect on hover. (optional, default is null)    
-- [``Sprite``](Sprite) **rectClick **: Rect on click. (optional, default is null)   
+- [``Rect``](Rect) **rectNormal**: Default rect.    
+- [``Rect``](Rect) **rectHover**: Rect on hover. (optional, default is null)    
+- [``Rect``](Rect) **rectClick**: Rect on click. (optional, default is null)   
 ```javascript
 new SimpleSpriteButton(30, 30, 50, 50, img, rectNormal, rectHover = null, rectClick);
 ```
