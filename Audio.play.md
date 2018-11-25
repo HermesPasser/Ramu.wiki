@@ -1,7 +1,7 @@
-[Audio](Audio).play(startAt = 0))   
+[Audio](Audio).play(startAt = 0)   
 
 ## Parameters
-- ``float`` **startAt **: Where in the audio will begin. (optional, default is 0)  
+- ``float`` **startAt**: Where in the audio will begin. (optional, default is 0)  
 
 ## Description
 Play the audio.  
