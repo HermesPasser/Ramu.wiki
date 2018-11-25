@@ -10,15 +10,15 @@ let audio = Ramu.Audio("audio.ogg");
 ```
 
 ## Properties
-- [audio](audio)  
-- [isPlaying](isPlaying)  
+- [audio](Audio.audio)  
+- [isPlaying](Audio.isPlaying)  
 
 ## Public Methods
-- [onAudioEnd](onAudioEnd)  
-- [pause](pause)  
-- [play](play)  
-- [resume](resume)  
-- [stop](stop)  
+- [onAudioEnd](Audio.onAudioEnd)  
+- [pause](Audio.pause)  
+- [play](Audio.play)  
+- [resume](Audio.resume)  
+- [stop](Audio.stop)  
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
