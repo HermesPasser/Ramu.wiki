@@ -1,8 +1,8 @@
 ``class`` Panorama : [GameObj](GameObj)
 
 ## Description
-Make a horizontal panorama effect using sprites. 
-**This class is depreciated**
+Make a horizontal panorama effect using sprites.  
+**Note: This class is depreciated**
 
 ## Constructor Parameters
 - ``Image Object`` **img**: Panorama image.  
