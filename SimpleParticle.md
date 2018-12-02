@@ -13,7 +13,7 @@ img, rect, lifeSpan, particleNumber
 - ``int`` **particleNumber**: Number of particles.   
 ```javascript
 let img = Ramu.Utils.getImage("https://github.com/HermesPasser/Ramu/blob/master/demos/img/particleblue.png?raw=true");
-let particle = SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
+let particle = new SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
 ``` 
 
 ## Properties
