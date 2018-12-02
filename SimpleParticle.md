@@ -25,7 +25,6 @@ let particle = new SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
 ## Public Methods
 - [init](SimpleParticle.init)   
 - [setDrawPriority](SimpleParticle.setDrawPriority) 
-- [start](SimpleParticle.start)   
 
 ## Inherited Members
 - [canDestroy](GameObj.canDestroy)  
