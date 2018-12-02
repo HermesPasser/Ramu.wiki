@@ -36,6 +36,6 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 ### Utils
 [Destroyer](Destroyer)  
 [Audio](Audio)  
-Text  
+[Text](Text)  
 Panorama  
 SimpleParticle  
