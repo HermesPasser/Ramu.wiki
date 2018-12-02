@@ -1,23 +1,19 @@
 ``class`` SimpleParticle : [GameObj](GameObj)
 
 ## Description
-Make a horizontal panorama effect using sprites.  
+A particle system with an "explosion" effect.   
 
 **Note:** This class is depreciated.
 
 ## Constructor Parameters
 img, rect, lifeSpan, particleNumber
-- ``Image Object`` **img**: Panorama image.  
-- ``int`` **x**: Position in x.  
-- ``int`` **y**: Position in y.  
-- ``int`` **w**: Width.   
-- ``int`` **h**: Height. 
-- ``float`` **velocity**: X velocity. (optional, default is 20)   
-
-You can test this snippet of code [here](https://hermespasser.github.io/p/ramu/tryramu/?let%20img%20=%20Ramu.Utils.getImage(%22https://github.com/HermesPasser/Ramu/blob/master/demos/img/montains.png?raw=true%22);%0Alet%20panorama%20=%20new%20Panorama(img,%200,%200,%20500,%20500);%0ARamu.init();).
+- ``Image Object`` **img**: Particle image.  
+- [``Rect``](Rect) **rect**: Position and size.  
+- ``float`` **lifeSpan**: Time to particles vanish.  
+- ``int`` **particleNumber**: Number of particles.   
 ```javascript
-let img = Ramu.Utils.getImage("https://github.com/HermesPasser/Ramu/blob/master/demos/img/montains.png?raw=true");
-let panorama = new Panorama(img, 0, 0, 500, 500);
+let img = Ramu.Utils.getImage("https://github.com/HermesPasser/Ramu/blob/master/demos/img/particleblue.png?raw=true");
+let particle = SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
 ``` 
 
 ## Properties
