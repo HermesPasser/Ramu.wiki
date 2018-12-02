@@ -17,8 +17,7 @@ let particle = SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
 ``` 
 
 ## Properties
-- [destroyOnEnd ](SimpleParticle.destroyOnEnd)   
-- [drawPriority](SimpleParticle.drawPriority)   
+- [destroyOnEnd ](SimpleParticle.destroyOnEnd)    
 - [isOver](SimpleParticle.isOver)   
 - [lifeSpan](SimpleParticle.lifeSpan)   
 - [particleNumber](SimpleParticle.particleNumber)   
