@@ -10,6 +10,10 @@ Make a horizontal panorama effect using sprites.
 - ``int`` **w**: Width.   
 - ``int`` **h**: Height. 
 - ``float`` **velocity**: X velocity. (optional, default is 20)   
+```javascript
+let img = Ramu.Utils.getImage("https://github.com/HermesPasser/Ramu/blob/master/demos/img/montains.png?raw=true");
+let panorama = new Panorama(img, 0, 0, 500, 500);
+``` 
 
 ## Properties
 - [velocity](Panorama.velocity)   
