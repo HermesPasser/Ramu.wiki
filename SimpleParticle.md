@@ -23,7 +23,6 @@ let particle = new SimpleParticle(img, new Rect(2, 2, 5, 6), 100, 200);
 - [particleNumber](SimpleParticle.particleNumber)   
 
 ## Public Methods
-- [addToPosition](SimpleParticle.addToPosition)   
 - [init](SimpleParticle.init)   
 - [setDrawPriority](SimpleParticle.setDrawPriority) 
 - [start](SimpleParticle.start)   
