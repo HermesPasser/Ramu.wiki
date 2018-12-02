@@ -35,7 +35,10 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 
 ### Utils
 [Destroyer](Destroyer)  
-[Audio](Audio)  
+[Audio](Audio) 
+
+_The following classes can be removed or completed changed in future versions_
+ 
 [Text](Text)  
 Panorama  
 SimpleParticle  
