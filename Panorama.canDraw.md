@@ -1,4 +1,4 @@
-[Panorama](Panorama).canDraw()   
+[Panorama](Panorama).canDraw(bool)   
 
 ## Parameters
 ``bool`` **bool**: Flag to tells whether it will be drawn or not.  
