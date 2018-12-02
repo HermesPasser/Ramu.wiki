@@ -1,4 +1,4 @@
-``Rect`` [SimpleParticle](SimpleParticle).init()   
+[SimpleParticle](SimpleParticle).init()   
 
 ## Description
 Starts the particle animation.  
