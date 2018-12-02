@@ -40,5 +40,5 @@ Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
 _The following classes can be removed or completely changed in future versions_
  
 [Text](Text)  
-Panorama  
+[Panorama](Panorama)  
 SimpleParticle  
