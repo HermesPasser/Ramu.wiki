@@ -3,7 +3,7 @@
 ## Description
 Make a horizontal panorama effect using sprites.  
 
-**Note: This class is depreciated**
+**Note:** This class is depreciated.
 
 ## Constructor Parameters
 - ``Image Object`` **img**: Panorama image.  
