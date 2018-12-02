@@ -1,5 +1,3 @@
-Welcome to the Ramu wiki! I'll be adding information slowly so be patient!
-
 ## Objects
 [keyCode](keyCode)  
 
@@ -41,4 +39,4 @@ _The following classes has a very specific behavior and can be removed or comple
  
 [Text](Text)  
 [Panorama](Panorama)  
-SimpleParticle  
+[SimpleParticle](SimpleParticle)  
