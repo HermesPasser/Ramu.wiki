@@ -8,7 +8,7 @@ Displays a simple text.
 - ``int`` **x**: Position in x.  
 - ``int`` **y**: Position in y.  
 - ``int`` **maxWidth**: Line width.   
-- ``int`` **lineHeight **: Line height. (optional, default is 25)   
+- ``int`` **lineHeight**: Line height. (optional, default is 25)   
 
 ## Properties
 - [fillStyle](Text.fillStyle) 
