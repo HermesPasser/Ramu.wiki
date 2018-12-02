@@ -1,4 +1,4 @@
-[Panorama](Panorama).canDraw()   
+[Panorama](Panorama).canDraw(num)   
 
 ## Parameters
 ``int`` **num**: Value of [canDraw](Drawable.drawPriority) of its animations.  
